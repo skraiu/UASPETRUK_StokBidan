@@ -1,0 +1,23 @@
+kode,nama,kategori,stok,harga,kedaluwarsa
+OBT-001,Paracetamol 500 mg,Obat,40,5000,2027-08-30
+OBT-002,Amoxicillin 500 mg,Obat,25,12000,2027-03-12
+OBT-003,Asam Mefenamat 500 mg,Obat,8,9000,2027-06-20
+OBT-004,Oksitosin 10 IU,Obat,12,35000,2027-02-10
+OBT-005,Metronidazole 500 mg,Obat,30,7500,2026-12-31
+OBT-006,Antasida Doen,Obat,50,3000,2027-09-15
+OBT-007,Cefadroxil 500 mg,Obat,6,15000,2026-10-01
+VIT-001,Asam Folat 400 mcg,Vitamin,60,2000,2027-01-15
+VIT-002,Tablet Tambah Darah,Vitamin,80,1500,2027-05-05
+VIT-003,Vitamin B Kompleks,Vitamin,9,4000,2027-04-18
+VIT-004,Vitamin C 500 mg,Vitamin,45,2500,2027-11-30
+VIT-005,Kalsium Laktat,Vitamin,20,3500,2027-07-07
+ALT-001,Termometer Digital,Alat,10,45000,2030-01-01
+ALT-002,Tensimeter Digital,Alat,4,350000,2030-01-01
+ALT-003,Stetoskop,Alat,5,120000,2031-01-01
+ALT-004,Timbangan Bayi,Alat,3,450000,2031-01-01
+HBS-001,Sarung Tangan Steril,Habis pakai,100,1500,2028-05-01
+HBS-002,Kassa Steril,Habis pakai,70,2500,2028-02-20
+HBS-003,Alkohol 70% 100 ml,Habis pakai,15,8000,2027-10-10
+HBS-004,Spuit 3 ml,Habis pakai,90,1800,2028-08-08
+HBS-005,Masker Medis,Habis pakai,7,1000,2026-09-30
+HBS-006,Kapas Gulung,Habis pakai,35,6000,2028-03-03
